@@ -2,7 +2,7 @@
 ___
 ## Idea de la Clase Inventario
 
-**Creo que necesitamos Clase Inventario por la siguiente razón:** 
+**Creemos que necesitamos Clase Inventario por la siguiente razón:** 
 
 * Se necesita almacenar los objetos instanciados de la clase Producto en una estructura de datos o (Serializandolos en un archivo), con un atributo que los almacene.
 
