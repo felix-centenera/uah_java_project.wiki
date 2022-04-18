@@ -1,0 +1,1 @@
+Me parece perfecto el diagrama de casos de uso.
