@@ -1,1 +1,0 @@
-* Estructura de datos para "invenatario"
